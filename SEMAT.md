@@ -2,7 +2,7 @@
 # Estado de alphas
 
 ## Stakeholders 2 
-- Aún no existe un feedback ya que la segunda parte del ´proyecto se encuentra en una fase inicial. 
+- Aún no existe un feedback ya que la segunda parte del proyecto se encuentra en una fase inicial. 
 
 ## Opportunity 2 
 - No se cumple que se tenga un valor claro ni cuantificado del proyecto 
