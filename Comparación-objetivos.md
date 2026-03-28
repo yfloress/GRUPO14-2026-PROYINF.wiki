@@ -1,8 +1,5 @@
-Objetivo general: 
-Se cumple el objetivo general, ya que se creó una web operativa la cual calcula y ofrece préstamos al instante con solo solicitar algunos datos, si bien falta pulir ámbitos como la autenticación, es un proyecto que con ciertas mejoras podría ser escalado. 
+Objetivo general: Se cumple el objetivo general, ya que se creó una web operativa que calcula y ofrece préstamos al instante con solo solicitar algunos datos. Si bien falta pulir aspectos como la autenticación, es un proyecto que, con ciertas mejoras, podría escalarse.
 
-Objetivos específicos: 
-Asumiendo que los botones placeholder se tomen como reales, entonces el objetivo de optimizar los procesos críticos de un préstamo y eliminar los tramites presenciales se cumplen. Por otro lado, el objetivo de app móvil no se cumple debido a que nunca se llevó a cabo, en el caso de las validaciones digitales, no fue implementada la validación de la veracidad de los documentos, esto es un objetivo del nuevo proyecto, por último, los servicios de terceros no pueden ser implementados ya que requieren que la institución sea real, además de ser pagados. 
+Objetivos específicos: Asumiendo que los botones placeholder se consideren como reales, el objetivo de optimizar los procesos críticos de un préstamo y eliminar los trámites presenciales se cumple. Por otro lado, el objetivo de desarrollar una aplicación móvil no se cumple, ya que nunca se llevó a cabo. En el caso de las validaciones digitales, no se implementó la verificación de la veracidad de los documentos; este es un objetivo del nuevo proyecto. Por último, los servicios de terceros no pueden implementarse, ya que requieren que la institución sea real, además de ser pagados.
 
-Criterios de éxito: 
-Se cumplen la mayoría de los criterios señalados, solo faltaría implementar el desembolso del dinero (placeholder) en la cuenta del usuario una vez aceptado el crédito 
+Criterios de éxito: Se cumple la mayoría de los criterios señalados; solo faltaría implementar el desembolso del dinero (actualmente como placeholder) en la cuenta del usuario una vez aceptado el crédito.
