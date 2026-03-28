@@ -10,5 +10,7 @@ Los elementos trabajados son los siguientes:
 - [Resultados Finales](./Resultados-Finales)
 - [SEMAT](./SEMAT)
 - [Estado de Proyecto](./estado-de-proyecto)
+- [Comparación Obejtivos](./Comparación-objetivos)
+
 
 
