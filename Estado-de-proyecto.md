@@ -1,6 +1,6 @@
 | ID | Requisito (HU)                         | Estado Actual      | Evidencia                                      | Comentario                                                                 |
 |----|----------------------------------------|--------------------|------------------------------------------------|---------------------------------------------------------------------------|
-| 1  | Solicitud de Préstamo                  | Implementado       |                                                |                                                                           |
+| 1  | Solicitud de Préstamo                  | Implementado       | Funcionalidad visible y funcional en el proyecto.                                                |                                                                           |
 | 2  | Gestión de Pagos                       | Implementado       |                                                |                                                                           |
 | 3  | Evaluación de Riesgo                   | Implementado       | Funcionalidad visible y funcional en el proyecto. | Dado que esta HU está relacionada con la HU 7, se deben realizar los cambios necesarios una vez que esta última se implemente correctamente. |
 | 4  | Préstamo Preaprobado en Campaña        | Hecho              |                                                |                                                                           |
