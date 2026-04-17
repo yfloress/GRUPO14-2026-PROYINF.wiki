@@ -14,5 +14,5 @@ Los elementos trabajados son los siguientes:
 - [Estado de Proyecto](./estado-de-proyecto)
 - [Comparación Objetivos](./Comparación-objetivos)
 - [Actualización modelo de dominio y diagrama de contexto](./Actualización-modelo-de-dominio-y-diagrama-de-contexto)
-
+- [Nuevos objetivos y actores](./Nuevos-objetivos-y-actores)
 
