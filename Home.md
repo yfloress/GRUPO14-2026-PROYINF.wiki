@@ -12,7 +12,7 @@ Los elementos trabajados son los siguientes:
 2026-1
 - [SEMAT](./SEMAT)
 - [Estado de Proyecto](./estado-de-proyecto)
-- [Comparación Obejtivos](./Comparación-objetivos)
+- [Comparación Objetivos](./Comparación-objetivos)
 
 
 
