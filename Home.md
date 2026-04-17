@@ -13,6 +13,6 @@ Los elementos trabajados son los siguientes:
 - [SEMAT](./SEMAT)
 - [Estado de Proyecto](./estado-de-proyecto)
 - [Comparación Objetivos](./Comparación-objetivos)
-
+- [Actualización modelo de dominio y diagrama de contexto](./Actualización-modelo-de-dominio-y-diagrama-de-contexto)
 
 
