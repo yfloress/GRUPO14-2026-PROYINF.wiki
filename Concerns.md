@@ -17,6 +17,6 @@ Trade off: Se cambiario rendimiento (ya que debería de encriptar y desencriptar
 3-Usabilidad del proceso de solicitud:
 Para pedir un préstamo el usuario debe pasar por varios pasos: registrarse, ingresar sus datos personales y financieros, completar la evaluación de riesgo (scoring) y concretar la solicitud.
 Al cliente le preocupa que un proceso con tantos pasos y formularios se vuelva confuso y   que el usuario se pierda o no sepa cuánto le falta para terminar, lo que puede llevar a que abandone la solicitud a la mitad.
-Una posible mejora seria agregar un indicador de progreso (una línea de pasos tipo "paso 2 de 4") que le muestre al usuario en qué etapa va y cuánto le falta, haciendo el flujo más claro y guiado.\
+Una posible mejora seria agregar un indicador de progreso (una línea de pasos tipo "paso 2 de 4") que le muestre al usuario en qué etapa va y cuánto le falta, haciendo el flujo más claro y guiado.
 
 Trade off: Se cambiaria simplicidad de desarrollo por usabilidad, ya que mantener este indicador de progreso obliga a coordinar y sincronizar todos los pasos del flujo entre sí (cada vez que se agregue o cambie un paso hay que actualizarlo), agregando más trabajo de desarrollo a cambio de una experiencia más clara para el usuario.
