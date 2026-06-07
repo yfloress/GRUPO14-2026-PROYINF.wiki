@@ -16,4 +16,5 @@ Los elementos trabajados son los siguientes:
 - [Actualización modelo de dominio y diagrama de contexto](./Actualización-modelo-de-dominio-y-diagrama-de-contexto)
 - [Nuevos objetivos y actores](./Nuevos-objetivos-y-actores)
 - [Tablero](https://tablero-digital.dcc.uchile.cl/invite/board/224/c99fd271de542611)
+- [Concerns](./Concerns)
 
