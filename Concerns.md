@@ -11,7 +11,7 @@ Trade off: Se cambiaria velocidad por disponibilidad/estabilidad del sistema, pe
 El sistema captura datos personales, ingresos mensuales y digitaliza documentos confidenciales (Cédula de Identidad, liquidaciones de sueldo, etc). Al cliente le preocupa el riesgo de una pérdida de información o un hackeo a la base de datos. 
 Una posible mejora seria la implementación de cifrado de datos y quizá un ingreso con código enviado en el momento. 
 
-Trade off: Se cambiario rendimiento (ya que debería de encriptar y desencriptar a cada rato) por mayor seguridad.
+Trade off: Se cambiaria rendimiento (ya que debería de encriptar y desencriptar a cada rato) por mayor seguridad.
 
 
 3-Usabilidad del proceso de solicitud:
